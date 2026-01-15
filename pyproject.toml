@@ -10,6 +10,8 @@ dependencies = [
     "langchain>=1.2.3",
     "langchain-ollama>=1.0.1",
     "langchain-openai>=1.1.7",
+    "langchain-tavily>=0.2.16",
     "ollama>=0.6.1",
     "python-dotenv>=1.2.1",
+    "tavily>=1.1.0",
 ]
