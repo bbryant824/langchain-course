@@ -2,9 +2,8 @@ import os
 
 from dotenv import load_dotenv
 from langchain_core.prompts import PromptTemplate
-from langchain_openai import ChatOpenAI
 from langchain_ollama import ChatOllama
-
+from langchain_openai import ChatOpenAI
 
 load_dotenv()
 
@@ -26,11 +25,10 @@ def main():
     )
 
     llm = ChatOpenAI(temperature=0.0, model="gpt-4o")
-    #llm = ChatOllama(temperature=0.0, model="gemma3:270m")
+    # llm = ChatOllama(temperature=0.0, model="gemma3:270m")
     chain = summary_prompt_template | llm
     response = chain.invoke({"information": information})
     print(response.content)
-
 
 
 if __name__ == "__main__":
